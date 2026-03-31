@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering DOM - Laboratório Avançado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- SEÇÃO 1: TEMA -->
+    <header>
+        <h1>Explorador de DOM 2.0</h1>
+        <button id="btn-theme-toggle">Alternar Modo Noturno</button>
+    </header>
+    <main class="container">
+        <!-- SEÇÃO 2: ÁRVORE E NAVEGAÇÃO -->
+        <section class="card" id="secao-familia">
+            <h2>1. Árvore e Parentesco (Traversing)</h2>
+            <div id="container-pai" class="caixa-teste">
+                <p>Sou o Filho 1 (Parágrafo)</p>
+                <span id="filho-foco">Sou o Filho 2 (Alvo do Foco)</span>
+                <p>Sou o Filho 3 (Parágrafo)</p>
+            </div>
+            <button onclick="explorarParentesco()">Mapear Família no Console</button>
+        </section>
+        <!-- SEÇÃO 3: SELEÇÃO E ESTILO (O PINTOR) -->
+        <section class="card" id="secao-selecao">
+            <h2>2. Seleção e Estilos (Classes vs Inline)</h2>
+            <div class="lista-itens">
+                <div class="item-teste">Item A</div>
+                <div class="item-teste">Item B</div>
+                <div class="item-teste">Item C</div>
+            </div>
+            <div class="controles">
+                <button id="btn-estilo-massa">Destacar Todos (forEach)</button>
+                <button id="btn-reset">Resetar</button>
+            </div>
+        </section>
+        <!-- SEÇÃO 4: CRIAÇÃO E DELEGAÇÃO (O LEGO) -->
+        <section class="card" id="secao-sistema">
+
+            <h2>3. Criação Dinâmica e Delegação</h2>
+            <div class="input-group">
+                <input type="text" id="input-log" placeholder="Digite uma mensagem...">
+                <button id="btn-add-log">Gerar Log</button>
+            </div>
+            <ul id="lista-logs">
+                <!-- Logs entrarão aqui via JS -->
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
